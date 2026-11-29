@@ -48,9 +48,15 @@ params:
     logo: strapline.svg
     # Social media links (GitHub, Twitter, etc.). All are optional.
     socialmedia:
-      - link: https://twitter.com/oam_dev
+      - link: https://x.com/kubevela
         icon: twitter
-        name: Twitter
+        name: X
+      - link: https://www.linkedin.com/company/kubevela
+        icon: linkedin
+        name: Linkedin
+      - link: https://www.youtube.com/@KubeVela
+        icon: youtube-play
+        name: Youtube
       - link: https://cloud-native.slack.com/archives/C01BLQ3HTJA
         icon: users
         name: Slack
